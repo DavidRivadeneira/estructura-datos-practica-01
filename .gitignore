@@ -1,0 +1,19 @@
+# Archivos generados por Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Material del curso (no se publica)
+material_eva/
+
+# Archivos del sistema y del editor
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
